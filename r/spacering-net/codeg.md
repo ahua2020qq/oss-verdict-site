@@ -1,0 +1,56 @@
+# spacering-net/codeg
+
+> Apache-2.0 · Rust · 4,861★ · 队列：中腰部（2026-11 发现队列）
+> 仓库：https://github.com/spacering-net/codeg · 数据截至：2026-12-05T21:21:16.399Z · 本档案观测自 2026-11-01
+
+## 当前状态（最近实测 200）
+
+| 字段 | 值 |
+|---|---|
+| Stars | 4,861（+611（观测期）） |
+| Forks / Issues / Watchers | 614 / 481 / 11 |
+| Contributors | 63 |
+| 最近推送 | 2026-12-05T14:45:10Z |
+| 最新版本 | v0.51.1（2026-12-03）· [发布页](https://github.com/spacering-net/codeg/releases/tag/v0.51.1) |
+| License | Apache-2.0 · [许可文件](https://github.com/spacering-net/codeg/blob/HEAD/LICENSE) |
+| Homepage | https://docs.codeg.app |
+| Topics | acp, ade, agent, agy, antigravity-cli, claude-code, codex, deepseek-harness, grok-build, gui, multi-agent, opencode, personal-agent, pi, vibe-coding, worktrees |
+| 状态 | 活跃采集中 |
+
+## 事件时间线（证据链，共 18 条）
+
+| 日期 | 事件 | 详情与证据 |
+|---|---|---|
+| 2026-12-03 | 🏷️ 新版本 | tag: v0.51.1；published_at: 2026-12-03T09:55:24Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.51.1) |
+| 2026-12-02 | 🏷️ 标签变更 | from: ["acp","ade","agent","claude-code","code-generation","codex","deepseek-harness","grok-build","gui","multi-agent","opencode","pi","terminal","vibe-coding", [↗](https://github.com/spacering-net/codeg) |
+| 2026-12-02 | 🏷️ 新版本 | tag: v0.50.2；published_at: 2026-12-01T09:45:54Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.50.2) |
+| 2026-11-29 | 🏷️ 新版本 | tag: v0.50.1；published_at: 2026-11-29T13:39:32Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.50.1) |
+| 2026-11-28 | 🏷️ 新版本 | tag: v0.50.0；published_at: 2026-11-28T18:55:51Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.50.0) |
+| 2026-11-27 | 🏷️ 新版本 | tag: v0.49.0；published_at: 2026-11-27T02:19:19Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.49.0) |
+| 2026-11-24 | 🏷️ 新版本 | tag: v0.48.1；published_at: 2026-11-24T10:18:10Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.48.1) |
+| 2026-11-24 | 🏷️ 新版本 | tag: v0.48.0；published_at: 2026-11-24T01:59:37Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.48.0) |
+| 2026-11-20 | 🏷️ 新版本 | tag: v0.47.0；published_at: 2026-11-20T02:12:35Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.47.0) |
+| 2026-11-19 | 🏷️ 新版本 | tag: v0.46.0；published_at: 2026-11-18T19:47:45Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.46.0) |
+| 2026-11-15 | 🏷️ 新版本 | tag: v0.45.0；published_at: 2026-11-15T09:37:42Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.45.0) |
+| 2026-11-14 | 🏷️ 新版本 | tag: v0.44.0；published_at: 2026-11-13T22:08:53Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.44.0) |
+| 2026-11-12 | 🏷️ 新版本 | tag: v0.43.0；published_at: 2026-11-12T16:10:05Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.43.0) |
+| 2026-11-11 | 🏷️ 新版本 | tag: v0.42.3；published_at: 2026-11-11T06:04:57Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.42.3) |
+| 2026-11-10 | 🏷️ 新版本 | tag: v0.42.2；published_at: 2026-11-10T05:03:51Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.42.2) |
+| 2026-11-07 | 🏷️ 新版本 | tag: v0.42.1；published_at: 2026-11-06T23:38:38Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.42.1) |
+| 2026-11-04 | 🏷️ 新版本 | tag: v0.42.0；published_at: 2026-11-03T23:31:19Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.42.0) |
+| 2026-11-03 | 🏷️ 新版本 | tag: v0.41.4；published_at: 2026-11-02T18:52:48Z [↗](https://github.com/spacering-net/codeg/releases/tag/v0.41.4) |
+
+## 判定
+
+**🟢 结论：活跃** — aliveness 0.950
+（方法 v0.1 · 计算于 2026-12-05T21:21Z · 数据截至见页首）
+
+成分：0.40×推送 1.00（0 天前）+ 0.25×发布 1.00（12 个月 213 发）+ 0.20×动量 1.00（队列分位 0.96，16.96★/天）+ 0.15×广度 0.67（63 贡献者）
+
+> 方法全文、权重与已知局限：[VERDICT_METHOD_v0](https://github.com/ahua2020qq/oss-verdict/blob/master/docs/VERDICT_METHOD_v0.md)（公开、版本化）。判定会错，可被证据驳斥；本页事实与事件即证据。
+
+## 数据口径
+
+- 快照语义：`200` = 当日实测；`304` = GitHub ETag 确认未变，数值沿用上次（是确认，不是编造）。
+- 来源：GitHub 公共 API 日度采集的派生整理，与 GitHub 无隶属关系。页面内容 CC BY 4.0。
+- 本页稳定地址：https://ahua2020qq.github.io/oss-verdict-site/r/spacering-net/codeg.md

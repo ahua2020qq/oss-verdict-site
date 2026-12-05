@@ -1,0 +1,51 @@
+# vitobotta/hetzner-k3s
+
+> MIT · Crystal · 3,741★ · 队列：中腰部（2026-11 发现队列）
+> 仓库：https://github.com/vitobotta/hetzner-k3s · 数据截至：2026-12-05T21:21:16.399Z · 本档案观测自 2026-11-01
+
+## 当前状态（最近实测 200）
+
+| 字段 | 值 |
+|---|---|
+| Stars | 3,741（+26（观测期）） |
+| Forks / Issues / Watchers | 230 / 1 / 32 |
+| Contributors | 61 |
+| 最近推送 | 2026-12-05T13:22:25Z |
+| 最新版本 | v2.21.0（2026-12-05）· [发布页](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.21.0) |
+| License | MIT · [许可文件](https://github.com/vitobotta/hetzner-k3s/blob/HEAD/LICENSE) |
+| Homepage | https://hetzner-k3s.com/ |
+| Topics | crystal, crystal-lang, crystal-language, devops, docker, hetzner, hetzner-api, hetzner-cloud, k3s, k8s, kubernetes |
+| 状态 | 活跃采集中 |
+
+## 事件时间线（证据链，共 13 条）
+
+| 日期 | 事件 | 详情与证据 |
+|---|---|---|
+| 2026-12-05 | 🏷️ 新版本 | tag: v2.21.0；published_at: 2026-12-05T13:35:39Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.21.0) |
+| 2026-12-05 | 🏷️ 新版本 | tag: v2.20.0；published_at: 2026-12-04T21:47:00Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.20.0) |
+| 2026-12-04 | 🏷️ 新版本 | tag: v2.19.0；published_at: 2026-12-03T22:30:37Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.19.0) |
+| 2026-11-27 | 🏷️ 新版本 | tag: v2.18.1；published_at: 2026-11-27T18:52:31Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.18.1) |
+| 2026-11-22 | 🏷️ 新版本 | tag: v2.18.0；published_at: 2026-11-22T15:34:40Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.18.0) |
+| 2026-11-21 | 🏷️ 新版本 | tag: v2.17.0；published_at: 2026-11-21T18:50:58Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.17.0) |
+| 2026-11-20 | 🏷️ 新版本 | tag: v2.15.0；published_at: 2026-11-20T19:42:43Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.15.0) |
+| 2026-11-19 | 🏷️ 新版本 | tag: v2.14.0；published_at: 2026-11-18T22:44:08Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.14.0) |
+| 2026-11-16 | 🏷️ 新版本 | tag: v2.13.1；published_at: 2026-11-16T16:26:18Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.13.1) |
+| 2026-11-15 | 🏷️ 新版本 | tag: v2.11.0；published_at: 2026-11-15T17:27:23Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.11.0) |
+| 2026-11-14 | 🏷️ 新版本 | tag: v2.10.0；published_at: 2026-11-14T14:26:57Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.10.0) |
+| 2026-11-13 | 🏷️ 新版本 | tag: v2.9.0；published_at: 2026-11-13T17:42:04Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.9.0) |
+| 2026-11-07 | 🏷️ 新版本 | tag: v2.8.0；published_at: 2026-11-07T15:56:32Z [↗](https://github.com/vitobotta/hetzner-k3s/releases/tag/v2.8.0) |
+
+## 判定
+
+**🟢 结论：活跃** — aliveness 0.840
+（方法 v0.1 · 计算于 2026-12-05T21:21Z · 数据截至见页首）
+
+成分：0.40×推送 1.00（0 天前）+ 0.25×发布 0.80（12 个月 11 发）+ 0.20×动量 0.70（队列分位 0.58，0.89★/天）+ 0.15×广度 0.66（61 贡献者）
+
+> 方法全文、权重与已知局限：[VERDICT_METHOD_v0](https://github.com/ahua2020qq/oss-verdict/blob/master/docs/VERDICT_METHOD_v0.md)（公开、版本化）。判定会错，可被证据驳斥；本页事实与事件即证据。
+
+## 数据口径
+
+- 快照语义：`200` = 当日实测；`304` = GitHub ETag 确认未变，数值沿用上次（是确认，不是编造）。
+- 来源：GitHub 公共 API 日度采集的派生整理，与 GitHub 无隶属关系。页面内容 CC BY 4.0。
+- 本页稳定地址：https://ahua2020qq.github.io/oss-verdict-site/r/vitobotta/hetzner-k3s.md

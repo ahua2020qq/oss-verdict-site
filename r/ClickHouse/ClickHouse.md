@@ -1,0 +1,60 @@
+# ClickHouse/ClickHouse
+
+> Apache-2.0 · C++ · 51,383★ · 队列：头部（2025-10 名人堂队列）
+> 仓库：https://github.com/ClickHouse/ClickHouse · 数据截至：2026-12-05T21:21:16.399Z · 本档案观测自 2026-11-01
+
+## 当前状态（最近实测 200）
+
+| 字段 | 值 |
+|---|---|
+| Stars | 51,383（+684（观测期）） |
+| Forks / Issues / Watchers | 9,382 / 10,428 / 699 |
+| Contributors | 310 |
+| 最近推送 | 2026-12-05T21:04:14Z |
+| 最新版本 | v26.9.47.10-stable（2026-12-05）· [发布页](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.47.10-stable) |
+| License | Apache-2.0 · [许可文件](https://github.com/ClickHouse/ClickHouse/blob/HEAD/LICENSE) |
+| Homepage | https://clickhouse.com |
+| Topics | ai, analytics, big-data, clickhouse, cloud-native, cpp, database, dbms, distributed, embedded, hacktoberfest, lakehouse, mpp, olap, rust, self-hosted, sql |
+| 状态 | 活跃采集中 |
+
+## 事件时间线（证据链，共 22 条）
+
+| 日期 | 事件 | 详情与证据 |
+|---|---|---|
+| 2026-12-05 | 🏷️ 新版本 | tag: v26.9.47.10-stable；published_at: 2026-12-05T17:21:55Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.47.10-stable) |
+| 2026-12-04 | 🏷️ 新版本 | tag: v26.9.46.12-stable；published_at: 2026-12-04T17:06:10Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.46.12-stable) |
+| 2026-12-03 | 🏷️ 新版本 | tag: v26.9.45.22-stable；published_at: 2026-12-03T16:32:31Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.45.22-stable) |
+| 2026-12-03 | 🏷️ 新版本 | tag: v26.8.54.12-lts；published_at: 2026-12-03T15:13:10Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.54.12-lts) |
+| 2026-12-02 | 🏷️ 新版本 | tag: v26.8.53.10-lts；published_at: 2026-12-02T15:05:13Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.53.10-lts) |
+| 2026-12-02 | 🏷️ 新版本 | tag: v26.9.43.13-stable；published_at: 2026-12-01T16:19:58Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.43.13-stable) |
+| 2026-12-01 | 🏷️ 新版本 | tag: v26.3.76.2-lts；published_at: 2026-11-30T14:55:57Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.3.76.2-lts) |
+| 2026-11-29 | 🏷️ 新版本 | tag: v26.9.42.15-stable；published_at: 2026-11-29T16:28:27Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.42.15-stable) |
+| 2026-11-28 | 🏷️ 新版本 | tag: v26.8.50.9-lts；published_at: 2026-11-28T17:12:08Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.50.9-lts) |
+| 2026-11-27 | 🏷️ 新版本 | tag: v26.9.41.4-stable；published_at: 2026-11-27T17:14:24Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.41.4-stable) |
+| 2026-11-26 | 🏷️ 新版本 | tag: v26.9.40.9-stable；published_at: 2026-11-26T17:43:23Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.40.9-stable) |
+| 2026-11-25 | 🏷️ 新版本 | tag: v26.9.39.7-stable；published_at: 2026-11-25T17:09:08Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.39.7-stable) |
+| 2026-11-24 | 🏷️ 新版本 | tag: v26.11.1.2942-stable；published_at: 2026-11-24T19:56:39Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.11.1.2942-stable) |
+| 2026-11-24 | 🏷️ 新版本 | tag: v26.9.37.5-stable；published_at: 2026-11-23T18:06:42Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.37.5-stable) |
+| 2026-11-22 | 🏷️ 新版本 | tag: v26.9.36.3-stable；published_at: 2026-11-22T16:42:32Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.36.3-stable) |
+| 2026-11-21 | 🏷️ 新版本 | tag: v26.9.35.9-stable；published_at: 2026-11-21T16:51:09Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.35.9-stable) |
+| 2026-11-20 | 🏷️ 新版本 | tag: v26.9.34.16-stable；published_at: 2026-11-20T17:44:43Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.34.16-stable) |
+| 2026-11-19 | 🏷️ 新版本 | tag: v26.9.33.10-stable；published_at: 2026-11-19T15:51:25Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.33.10-stable) |
+| 2026-11-19 | 🏷️ 新版本 | tag: v26.8.41.14-lts；published_at: 2026-11-19T14:14:59Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.41.14-lts) |
+| 2026-11-16 | 🏷️ 新版本 | tag: v26.9.30.7-stable；published_at: 2026-11-16T15:46:41Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.30.7-stable) |
+| 2026-11-15 | 🏷️ 新版本 | tag: v26.9.29.5-stable；published_at: 2026-11-15T14:14:31Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.29.5-stable) |
+| 2026-11-14 | 🏷️ 新版本 | tag: v26.9.28.166-stable；published_at: 2026-11-14T13:24:48Z [↗](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.28.166-stable) |
+
+## 判定
+
+**🟢 结论：活跃** — aliveness 0.958
+（方法 v0.1 · 计算于 2026-12-05T21:21Z · 数据截至见页首）
+
+成分：0.40×推送 1.00（0 天前）+ 0.25×发布 1.00（12 个月 262 发）+ 0.20×动量 0.85（队列分位 0.87，20.72★/天）+ 0.15×广度 0.92（310 贡献者）
+
+> 方法全文、权重与已知局限：[VERDICT_METHOD_v0](https://github.com/ahua2020qq/oss-verdict/blob/master/docs/VERDICT_METHOD_v0.md)（公开、版本化）。判定会错，可被证据驳斥；本页事实与事件即证据。
+
+## 数据口径
+
+- 快照语义：`200` = 当日实测；`304` = GitHub ETag 确认未变，数值沿用上次（是确认，不是编造）。
+- 来源：GitHub 公共 API 日度采集的派生整理，与 GitHub 无隶属关系。页面内容 CC BY 4.0。
+- 本页稳定地址：https://ahua2020qq.github.io/oss-verdict-site/r/ClickHouse/ClickHouse.md
