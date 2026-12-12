@@ -1,0 +1,51 @@
+# jacob-bd/gemini-notebook-mcp-cli
+
+> MIT · Python · 6,716★ · 队列：中腰部（2026-11 发现队列）
+> 仓库：https://github.com/jacob-bd/gemini-notebook-mcp-cli · 数据截至：2026-12-12T10:10:01.349Z · 本档案观测自 2026-11-01
+
+## 当前状态（最近实测 304 确认未变）
+
+| 字段 | 值 |
+|---|---|
+| Stars | 6,716（+280（观测期）） |
+| Forks / Issues / Watchers | 1,003 / 0 / 45 |
+| Contributors | 68 |
+| 最近推送 | 2026-12-11T21:06:47Z |
+| 最新版本 | v0.19.2（2026-12-11）· [发布页](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.19.2) |
+| License | MIT · [许可文件](https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/HEAD/LICENSE) |
+| Homepage | — |
+| Topics | —（确认未设置） |
+| 状态 | 活跃采集中 |
+
+## 事件时间线（证据链，共 13 条）
+
+| 日期 | 事件 | 详情与证据 |
+|---|---|---|
+| 2026-12-12 | 🏷️ 新版本 | tag: v0.19.2；published_at: 2026-12-11T21:06:49Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.19.2) |
+| 2026-12-11 | 🏷️ 新版本 | tag: v0.18.2；published_at: 2026-12-10T22:38:33Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.18.2) |
+| 2026-12-10 | 🏷️ 新版本 | tag: v0.18.0；published_at: 2026-12-09T21:32:20Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.18.0) |
+| 2026-12-09 | 🏷️ 新版本 | tag: v0.17.0；published_at: 2026-12-09T01:39:44Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.17.0) |
+| 2026-12-01 | 🏷️ 新版本 | tag: v0.16.10；published_at: 2026-11-30T23:46:04Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.10) |
+| 2026-11-26 | 🏷️ 新版本 | tag: v0.16.9；published_at: 2026-11-26T18:10:15Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.9) |
+| 2026-11-22 | 🏷️ 新版本 | tag: v0.16.6；published_at: 2026-11-22T03:21:36Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.6) |
+| 2026-11-15 | 🏷️ 新版本 | tag: v0.16.5；published_at: 2026-11-14T22:05:47Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.5) |
+| 2026-11-14 | 🏷️ 新版本 | tag: v0.16.4；published_at: 2026-11-13T21:01:57Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.4) |
+| 2026-11-09 | 🏷️ 新版本 | tag: v0.16.2；published_at: 2026-11-08T19:51:29Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.2) |
+| 2026-11-07 | 🏷️ 新版本 | tag: v0.16.1；published_at: 2026-11-06T19:51:19Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.1) |
+| 2026-11-05 | 🏷️ 新版本 | tag: v0.16.0；published_at: 2026-11-04T19:24:58Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.16.0) |
+| 2026-11-02 | 🏷️ 新版本 | tag: v0.15.9；published_at: 2026-11-02T13:32:37Z [↗](https://github.com/jacob-bd/gemini-notebook-mcp-cli/releases/tag/v0.15.9) |
+
+## 判定
+
+**🟢 结论：活跃** — aliveness 0.952
+（方法 v0.1 · 计算于 2026-12-12T10:10Z · 数据截至见页首）
+
+成分：0.40×推送 1.00（0 天前）+ 0.25×发布 1.00（12 个月 165 发）+ 0.20×动量 1.00（队列分位 0.91，7.32★/天）+ 0.15×广度 0.68（68 贡献者）
+
+> 方法全文、权重与已知局限：[VERDICT_METHOD_v0](https://github.com/ahua2020qq/oss-verdict/blob/master/docs/VERDICT_METHOD_v0.md)（公开、版本化）。判定会错，可被证据驳斥；本页事实与事件即证据。
+
+## 数据口径
+
+- 快照语义：`200` = 当日实测；`304` = GitHub ETag 确认未变，数值沿用上次（是确认，不是编造）。
+- 来源：GitHub 公共 API 日度采集的派生整理，与 GitHub 无隶属关系。页面内容 CC BY 4.0。
+- 本页稳定地址：https://ahua2020qq.github.io/oss-verdict-site/r/jacob-bd/gemini-notebook-mcp-cli.md

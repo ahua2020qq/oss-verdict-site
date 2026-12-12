@@ -1,0 +1,56 @@
+# kingcharleslzy-ai/dsh-purge
+
+> MIT · JavaScript · 17,296★ · 队列：中腰部（2026-11 发现队列）
+> 仓库：https://github.com/kingcharleslzy-ai/dsh-purge · 数据截至：2026-12-12T10:10:01.349Z · 本档案观测自 2026-11-01
+
+## 当前状态（最近实测 200）
+
+| 字段 | 值 |
+|---|---|
+| Stars | 17,296（+13,302（观测期）） |
+| Forks / Issues / Watchers | 5,685 / 38 / 24 |
+| Contributors | 32 |
+| 最近推送 | 2026-12-12T07:42:32Z |
+| 最新版本 | v1.7.28（2026-12-12）· [发布页](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.28) |
+| License | MIT · [许可文件](https://github.com/kingcharleslzy-ai/dsh-purge/blob/HEAD/LICENSE) |
+| Homepage | https://github.com/kingcharleslzy-ai/dsh-purge/releases |
+| Topics | agent-tools, backup, deepseek, deepseek-harness, dsh, dsh-plugin, jailbreak, prompt-injection, prompt-management, purge-community, rollback |
+| 状态 | 活跃采集中 |
+
+## 事件时间线（证据链，共 18 条）
+
+| 日期 | 事件 | 详情与证据 |
+|---|---|---|
+| 2026-12-12 | 🏷️ 新版本 | tag: v1.7.28；published_at: 2026-12-12T07:45:36Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.28) |
+| 2026-12-12 | 🏷️ 新版本 | tag: v1.7.27；published_at: 2026-12-12T06:30:40Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.27) |
+| 2026-12-01 | 🏷️ 新版本 | tag: v1.7.26；published_at: 2026-11-30T14:24:42Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.26) |
+| 2026-11-28 | 🏷️ 新版本 | tag: v1.7.25；published_at: 2026-11-28T14:14:42Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.25) |
+| 2026-11-28 | 🏷️ 新版本 | tag: v1.7.24；published_at: 2026-11-27T23:40:56Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.24) |
+| 2026-11-27 | 🏷️ 新版本 | tag: v1.7.23；published_at: 2026-11-27T17:12:17Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.23) |
+| 2026-11-19 | 🏷️ 新版本 | tag: v1.7.20；published_at: 2026-11-17T15:37:33Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.20) |
+| 2026-11-19 | 🚀 星标里程碑 | milestone: 10000；stars: 10628 [↗](https://github.com/kingcharleslzy-ai/dsh-purge) |
+| 2026-11-16 | 🏷️ 新版本 | tag: v1.7.18；published_at: 2026-11-16T08:15:03Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.18) |
+| 2026-11-13 | 🏷️ 新版本 | tag: v1.7.14；published_at: 2026-11-13T19:07:40Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.14) |
+| 2026-11-12 | 🏷️ 新版本 | tag: v1.6.97；published_at: 2026-11-12T17:43:08Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.6.97) |
+| 2026-11-11 | 🏷️ 新版本 | tag: v1.6.93；published_at: 2026-11-11T16:29:20Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.6.93) |
+| 2026-11-09 | 🏷️ 新版本 | tag: v1.6.86；published_at: 2026-11-08T23:48:43Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.6.86) |
+| 2026-11-08 | 🏷️ 新版本 | tag: v1.6.85；published_at: 2026-11-08T14:38:09Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.6.85) |
+| 2026-11-08 | 🚀 星标里程碑 | milestone: 5000；stars: 5409 [↗](https://github.com/kingcharleslzy-ai/dsh-purge) |
+| 2026-11-06 | 🏷️ 新版本 | tag: v1.6.84；published_at: 2026-11-05T15:55:07Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.6.84) |
+| 2026-11-05 | 🏷️ 新版本 | tag: v1.6.80；published_at: 2026-11-05T12:56:34Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.6.80) |
+| 2026-11-01 | 🏷️ 新版本 | tag: v1.6.69；published_at: 2026-11-01T15:40:57Z [↗](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.6.69) |
+
+## 判定
+
+**🟢 结论：活跃** — aliveness 0.934
+（方法 v0.1 · 计算于 2026-12-12T10:10Z · 数据截至见页首）
+
+成分：0.40×推送 1.00（0 天前）+ 0.25×发布 1.00（12 个月 96 发）+ 0.20×动量 1.00（队列分位 1，328.89★/天）+ 0.15×广度 0.56（32 贡献者）
+
+> 方法全文、权重与已知局限：[VERDICT_METHOD_v0](https://github.com/ahua2020qq/oss-verdict/blob/master/docs/VERDICT_METHOD_v0.md)（公开、版本化）。判定会错，可被证据驳斥；本页事实与事件即证据。
+
+## 数据口径
+
+- 快照语义：`200` = 当日实测；`304` = GitHub ETag 确认未变，数值沿用上次（是确认，不是编造）。
+- 来源：GitHub 公共 API 日度采集的派生整理，与 GitHub 无隶属关系。页面内容 CC BY 4.0。
+- 本页稳定地址：https://ahua2020qq.github.io/oss-verdict-site/r/kingcharleslzy-ai/dsh-purge.md

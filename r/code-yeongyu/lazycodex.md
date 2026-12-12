@@ -1,0 +1,59 @@
+# code-yeongyu/lazycodex
+
+> MIT · TypeScript · 3,995★ · 队列：中腰部（2026-11 发现队列）
+> 仓库：https://github.com/code-yeongyu/lazycodex · 数据截至：2026-12-12T10:10:01.349Z · 本档案观测自 2026-11-01
+
+## 当前状态（最近实测 304 确认未变）
+
+| 字段 | 值 |
+|---|---|
+| Stars | 3,995（+135（观测期）） |
+| Forks / Issues / Watchers | 258 / 20 / 11 |
+| Contributors | 2 |
+| 最近推送 | 2026-12-12T04:26:15Z |
+| 最新版本 | v5.1.107（2026-12-12）· [发布页](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.107) |
+| License | MIT · [许可文件](https://github.com/code-yeongyu/lazycodex/blob/HEAD/LICENSE) |
+| Homepage | https://lazycodex.ai |
+| Topics | ai, ai-agents, claude, claude-code, cli, codex, developer-tools, lazy, lazycodex, oh-my-openagent, omo, openai, orchestration, typescript |
+| 状态 | 活跃采集中 |
+
+## 事件时间线（证据链，共 21 条）
+
+| 日期 | 事件 | 详情与证据 |
+|---|---|---|
+| 2026-12-12 | 🏷️ 新版本 | tag: v5.1.107；published_at: 2026-12-12T04:26:15Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.107) |
+| 2026-12-06 | 🏷️ 新版本 | tag: v5.1.101；published_at: 2026-12-06T14:29:50Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.101) |
+| 2026-12-05 | 🏷️ 新版本 | tag: v5.1.99；published_at: 2026-12-05T04:40:22Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.99) |
+| 2026-12-04 | 🏷️ 新版本 | tag: v5.1.96；published_at: 2026-12-04T17:17:37Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.96) |
+| 2026-12-02 | 🏷️ 新版本 | tag: v5.1.92；published_at: 2026-12-02T15:18:10Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.92) |
+| 2026-12-01 | 🏷️ 新版本 | tag: v5.1.90；published_at: 2026-11-30T14:15:02Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.90) |
+| 2026-11-29 | 🏷️ 新版本 | tag: v5.1.86；published_at: 2026-11-28T21:22:05Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.86) |
+| 2026-11-26 | 🏷️ 新版本 | tag: v5.1.84；published_at: 2026-11-26T15:59:26Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.84) |
+| 2026-11-24 | 🏷️ 新版本 | tag: v5.1.83；published_at: 2026-11-24T02:39:25Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.83) |
+| 2026-11-24 | 🏷️ 新版本 | tag: v5.1.82；published_at: 2026-11-23T23:09:12Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.82) |
+| 2026-11-21 | 🏷️ 新版本 | tag: v5.1.81；published_at: 2026-11-21T21:53:00Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.81) |
+| 2026-11-19 | 🏷️ 新版本 | tag: v5.1.79；published_at: 2026-11-19T06:08:54Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.79) |
+| 2026-11-16 | 🏷️ 新版本 | tag: v5.1.75；published_at: 2026-11-16T19:28:06Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.75) |
+| 2026-11-15 | 🏷️ 新版本 | tag: v5.1.71；published_at: 2026-11-15T15:58:42Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.71) |
+| 2026-11-14 | 🏷️ 新版本 | tag: v5.1.70；published_at: 2026-11-14T07:15:10Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.70) |
+| 2026-11-11 | 🏷️ 新版本 | tag: v5.1.69；published_at: 2026-11-11T03:57:36Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.69) |
+| 2026-11-10 | 🏷️ 新版本 | tag: v5.1.68；published_at: 2026-11-10T19:33:14Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.68) |
+| 2026-11-09 | 🏷️ 新版本 | tag: v5.1.65；published_at: 2026-11-09T00:19:29Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.65) |
+| 2026-11-07 | 🏷️ 新版本 | tag: v5.1.64；published_at: 2026-11-07T16:57:21Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.64) |
+| 2026-11-03 | 🏷️ 新版本 | tag: v5.1.60；published_at: 2026-11-03T17:48:28Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.60) |
+| 2026-11-02 | 🏷️ 新版本 | tag: v5.1.58；published_at: 2026-11-02T13:40:08Z [↗](https://github.com/code-yeongyu/lazycodex/releases/tag/v5.1.58) |
+
+## 判定
+
+**🟢 结论：活跃** — aliveness 0.847
+（方法 v0.1 · 计算于 2026-12-12T10:10Z · 数据截至见页首）
+
+成分：0.40×推送 1.00（0 天前）+ 0.25×发布 1.00（12 个月 117 发）+ 0.20×动量 0.85（队列分位 0.8，2.9★/天）+ 0.15×广度 0.18（2 贡献者）
+
+> 方法全文、权重与已知局限：[VERDICT_METHOD_v0](https://github.com/ahua2020qq/oss-verdict/blob/master/docs/VERDICT_METHOD_v0.md)（公开、版本化）。判定会错，可被证据驳斥；本页事实与事件即证据。
+
+## 数据口径
+
+- 快照语义：`200` = 当日实测；`304` = GitHub ETag 确认未变，数值沿用上次（是确认，不是编造）。
+- 来源：GitHub 公共 API 日度采集的派生整理，与 GitHub 无隶属关系。页面内容 CC BY 4.0。
+- 本页稳定地址：https://ahua2020qq.github.io/oss-verdict-site/r/code-yeongyu/lazycodex.md
