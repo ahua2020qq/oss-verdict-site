@@ -1,0 +1,42 @@
+# harry0703/MoneyPrinterTurbo
+
+> MIT · Python · 149,699★ · 队列：头部（2025-10 名人堂队列）
+> 仓库：https://github.com/harry0703/MoneyPrinterTurbo · 数据截至：2026-12-18T22:49:06.282Z · 本档案观测自 2026-11-01
+
+## 当前状态（最近实测 200）
+
+| 字段 | 值 |
+|---|---|
+| Stars | 149,699（+12,638（观测期）） |
+| Forks / Issues / Watchers | 24,191 / 109 / 855 |
+| Contributors | 193 |
+| 最近推送 | 2026-12-17T06:01:30Z |
+| 最新版本 | v1.3.13（2026-12-15）· [发布页](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13) |
+| License | MIT · [许可文件](https://github.com/harry0703/MoneyPrinterTurbo/blob/HEAD/LICENSE) |
+| Homepage | — |
+| Topics | ai-video-generator, content-creation, ffmpeg, instagram-reels, llm, python, short-video, subtitles, text-to-speech, tiktok, video-automation, video-workflow, workflow-automation, youtube-shorts |
+| 状态 | 活跃采集中 |
+
+## 事件时间线（证据链，共 4 条）
+
+| 日期 | 事件 | 详情与证据 |
+|---|---|---|
+| 2026-12-15 | 🏷️ 新版本 | tag: v1.3.13；published_at: 2026-12-15T03:00:16Z [↗](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13) |
+| 2026-12-08 | 🏷️ 新版本 | tag: v1.3.12；published_at: 2026-12-08T05:33:03Z [↗](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12) |
+| 2026-11-24 | 🏷️ 新版本 | tag: v1.3.11；published_at: 2026-11-23T06:29:51Z [↗](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11) |
+| 2026-11-07 | 🏷️ 新版本 | tag: v1.3.10；published_at: 2026-11-07T00:43:54Z [↗](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.10) |
+
+## 判定
+
+**🟢 结论：活跃** — aliveness 0.977
+（方法 v0.1 · 计算于 2026-12-18T22:49Z · 数据截至见页首）
+
+成分：0.40×推送 1.00（1 天前）+ 0.25×发布 1.00（12 个月 13 发）+ 0.20×动量 1.00（队列分位 0.99，173.68★/天）+ 0.15×广度 0.85（193 贡献者）
+
+> 方法全文、权重与已知局限：[VERDICT_METHOD_v0](https://github.com/ahua2020qq/oss-verdict/blob/master/docs/VERDICT_METHOD_v0.md)（公开、版本化）。判定会错，可被证据驳斥；本页事实与事件即证据。
+
+## 数据口径
+
+- 快照语义：`200` = 当日实测；`304` = GitHub ETag 确认未变，数值沿用上次（是确认，不是编造）。
+- 来源：GitHub 公共 API 日度采集的派生整理，与 GitHub 无隶属关系。页面内容 CC BY 4.0。
+- 本页稳定地址：https://ahua2020qq.github.io/oss-verdict-site/r/harry0703/MoneyPrinterTurbo.md
