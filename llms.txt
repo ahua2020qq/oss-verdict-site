@@ -1,0 +1,68 @@
+# oss-verdict — 开源项目证据与事件档案
+
+> 日度采集的 5063 个 MIT/Apache 开源项目（头部+中腰部）时间序列与生命周期事件档案；每页附证据链接与数据截至时间戳。**活性判定已上线**（方法 v0.1，结论+评分+方法版本）。
+
+## 主要入口
+
+- [关于与数据口径](https://ahua2020qq.github.io/oss-verdict-site/index.md): 定位、三原则、引用建议
+- [全量目录](https://ahua2020qq.github.io/oss-verdict-site/catalog.md): 5056 个项目的证据页索引（/r/{owner}/{name}.md）
+- [事件流](https://ahua2020qq.github.io/oss-verdict-site/events/index.md): 归档/消失/改名/许可证变更/星标里程碑/新版本/描述·主页·标签突变
+- [star 增长榜](https://ahua2020qq.github.io/oss-verdict-site/rising.md): 观测期增长领先项目
+- [消亡名录](https://ahua2020qq.github.io/oss-verdict-site/gone.md): 404 消失、改名合并、隔离项目
+
+## 示例项目页（每页 = 当前状态 + 事件证据时间线 + 口径声明）
+
+- [public-apis/public-apis](https://ahua2020qq.github.io/oss-verdict-site/r/public-apis/public-apis.md): 506,872★, 0 events
+- [practical-tutorials/project-based-learning](https://ahua2020qq.github.io/oss-verdict-site/r/practical-tutorials/project-based-learning.md): 292,548★, 0 events
+- [trimstray/the-book-of-secret-knowledge](https://ahua2020qq.github.io/oss-verdict-site/r/trimstray/the-book-of-secret-knowledge.md): 269,716★, 0 events
+- [react/react](https://ahua2020qq.github.io/oss-verdict-site/r/react/react.md): 251,680★, 1 events
+- [anomalyco/opencode](https://ahua2020qq.github.io/oss-verdict-site/r/anomalyco/opencode.md): 237,266★, 12 events
+- [TheAlgorithms/Python](https://ahua2020qq.github.io/oss-verdict-site/r/TheAlgorithms/Python.md): 227,047★, 0 events
+- [ossu/computer-science](https://ahua2020qq.github.io/oss-verdict-site/r/ossu/computer-science.md): 214,096★, 0 events
+- [vuejs/vue](https://ahua2020qq.github.io/oss-verdict-site/r/vuejs/vue.md): 210,479★, 0 events
+- [microsoft/markitdown](https://ahua2020qq.github.io/oss-verdict-site/r/microsoft/markitdown.md): 205,110★, 1 events
+- [avelino/awesome-go](https://ahua2020qq.github.io/oss-verdict-site/r/avelino/awesome-go.md): 202,510★, 0 events
+- [tensorflow/tensorflow](https://ahua2020qq.github.io/oss-verdict-site/r/tensorflow/tensorflow.md): 200,417★, 2 events
+- [trekhleb/javascript-algorithms](https://ahua2020qq.github.io/oss-verdict-site/r/trekhleb/javascript-algorithms.md): 196,801★, 0 events
+- [microsoft/vscode](https://ahua2020qq.github.io/oss-verdict-site/r/microsoft/vscode.md): 194,827★, 11 events
+- [ohmyzsh/ohmyzsh](https://ahua2020qq.github.io/oss-verdict-site/r/ohmyzsh/ohmyzsh.md): 191,781★, 1 events
+- [ollama/ollama](https://ahua2020qq.github.io/oss-verdict-site/r/ollama/ollama.md): 191,748★, 13 events
+- [flutter/flutter](https://ahua2020qq.github.io/oss-verdict-site/r/flutter/flutter.md): 181,907★, 0 events
+- [twbs/bootstrap](https://ahua2020qq.github.io/oss-verdict-site/r/twbs/bootstrap.md): 175,699★, 1 events
+- [huggingface/transformers](https://ahua2020qq.github.io/oss-verdict-site/r/huggingface/transformers.md): 170,469★, 9 events
+- [Snailclimb/JavaGuide](https://ahua2020qq.github.io/oss-verdict-site/r/Snailclimb/JavaGuide.md): 160,011★, 2 events
+- [Genymobile/scrcpy](https://ahua2020qq.github.io/oss-verdict-site/r/Genymobile/scrcpy.md): 159,474★, 3 events
+- [langflow-ai/langflow](https://ahua2020qq.github.io/oss-verdict-site/r/langflow-ai/langflow.md): 157,572★, 7 events
+- [github/spec-kit](https://ahua2020qq.github.io/oss-verdict-site/r/github/spec-kit.md): 157,398★, 16 events
+- [langchain-ai/langchain](https://ahua2020qq.github.io/oss-verdict-site/r/langchain-ai/langchain.md): 151,301★, 16 events
+- [harry0703/MoneyPrinterTurbo](https://ahua2020qq.github.io/oss-verdict-site/r/harry0703/MoneyPrinterTurbo.md): 151,175★, 5 events
+- [Shubhamsaboo/awesome-llm-apps](https://ahua2020qq.github.io/oss-verdict-site/r/Shubhamsaboo/awesome-llm-apps.md): 149,808★, 1 events
+- [airbnb/javascript](https://ahua2020qq.github.io/oss-verdict-site/r/airbnb/javascript.md): 148,032★, 0 events
+- [yangshun/tech-interview-handbook](https://ahua2020qq.github.io/oss-verdict-site/r/yangshun/tech-interview-handbook.md): 144,173★, 0 events
+- [vercel/next.js](https://ahua2020qq.github.io/oss-verdict-site/r/vercel/next.js.md): 144,160★, 7 events
+- [microsoft/PowerToys](https://ahua2020qq.github.io/oss-verdict-site/r/microsoft/PowerToys.md): 143,179★, 3 events
+- [ggml-org/llama.cpp](https://ahua2020qq.github.io/oss-verdict-site/r/ggml-org/llama.cpp.md): 141,095★, 5 events
+- [openai/codex](https://ahua2020qq.github.io/oss-verdict-site/r/openai/codex.md): 140,435★, 17 events
+- [excalidraw/excalidraw](https://ahua2020qq.github.io/oss-verdict-site/r/excalidraw/excalidraw.md): 138,265★, 0 events
+- [shadcn-ui/ui](https://ahua2020qq.github.io/oss-verdict-site/r/shadcn-ui/ui.md): 131,869★, 3 events
+- [kubernetes/kubernetes](https://ahua2020qq.github.io/oss-verdict-site/r/kubernetes/kubernetes.md): 127,987★, 3 events
+- [TauricResearch/TradingAgents](https://ahua2020qq.github.io/oss-verdict-site/r/TauricResearch/TradingAgents.md): 127,681★, 8 events
+- [react/react-native](https://ahua2020qq.github.io/oss-verdict-site/r/react/react-native.md): 127,259★, 4 events
+- [microsoft/generative-ai-for-beginners](https://ahua2020qq.github.io/oss-verdict-site/r/microsoft/generative-ai-for-beginners.md): 126,170★, 0 events
+- [electron/electron](https://ahua2020qq.github.io/oss-verdict-site/r/electron/electron.md): 124,701★, 15 events
+- [browser-use/browser-use](https://ahua2020qq.github.io/oss-verdict-site/r/browser-use/browser-use.md): 124,592★, 15 events
+- [sherlock-project/sherlock](https://ahua2020qq.github.io/oss-verdict-site/r/sherlock-project/sherlock.md): 124,575★, 2 events
+- [mrdoob/three.js](https://ahua2020qq.github.io/oss-verdict-site/r/mrdoob/three.js.md): 123,225★, 1 events
+- [godotengine/godot](https://ahua2020qq.github.io/oss-verdict-site/r/godotengine/godot.md): 123,099★, 1 events
+- [nodejs/node](https://ahua2020qq.github.io/oss-verdict-site/r/nodejs/node.md): 122,784★, 7 events
+- [rust-lang/rust](https://ahua2020qq.github.io/oss-verdict-site/r/rust-lang/rust.md): 122,393★, 3 events
+- [openai/whisper](https://ahua2020qq.github.io/oss-verdict-site/r/openai/whisper.md): 116,685★, 0 events
+- [supabase/supabase](https://ahua2020qq.github.io/oss-verdict-site/r/supabase/supabase.md): 116,565★, 0 events
+- [tauri-apps/tauri](https://ahua2020qq.github.io/oss-verdict-site/r/tauri-apps/tauri.md): 114,334★, 6 events
+- [microsoft/TypeScript](https://ahua2020qq.github.io/oss-verdict-site/r/microsoft/TypeScript.md): 112,251★, 1 events
+- [microsoft/typescript](https://ahua2020qq.github.io/oss-verdict-site/r/microsoft/typescript.md): 111,712★, 1 events
+- [fatedier/frp](https://ahua2020qq.github.io/oss-verdict-site/r/fatedier/frp.md): 111,340★, 2 events
+
+## 程序化访问
+
+MCP server 提供工具：get_repo / search_repos / recent_events / star_gainers / dataset_stats（读同一档案库）。
